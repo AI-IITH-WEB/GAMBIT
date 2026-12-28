@@ -20,7 +20,7 @@ window.GAMBIT_ANNOUNCEMENTS = [
     date: 'Dec 2026',
     tag: 'People',
     title: 'Welcome, Navya SD!',
-    text: 'Navya joins GAMBIT Lab as a PhD student, jointly supervised by Dr. Sreedurga Gogulapati.',
+    text: 'Navya joins GAMBIT Lab as a PhD student, co-supervised by Dr. Sreedurga Gogulapati and Dr. Ganesh Ghalme.',
     link: 'people.html#current-students',
     linkText: 'Meet the lab'
   },
